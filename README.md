@@ -2,7 +2,7 @@
 
 Prototipo funcional web, Etapa 1 (Nucleo de empleo). Proyecto final de IS-701 Diseno Centrado en el Usuario, 7.º nivel A, periodo 2026-2, ULEAM.
 
-**Prototipo desplegado:** _pendiente (se completa al activar GitHub Pages)_
+**Prototipo desplegado:** https://kristhianbello.github.io/uleam-plataforma-empleo/
 
 ## Integrantes
 | Integrante | Area | Usuario GitHub |
