@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Tokens semanticos del sistema visual (responsable: equipo Diseno visual).
+   Ajustar paleta/tipografia aqui, nunca valores sueltos en componentes. */
+@theme {
+  --color-brand: #0b5d4b;
+  --color-brand-ink: #063a2f;
+  --color-accent: #e0a526;
+  --color-surface: #fbfaf6;
+  --color-ink: #1b1f1d;
+  --color-line: #d9d6cc;
+  --color-danger: #b3261e;
+}
+
+body { background: var(--color-surface); color: var(--color-ink); }
+:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 2px; }
